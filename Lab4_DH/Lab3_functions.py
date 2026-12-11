@@ -84,13 +84,13 @@ def PropagationFresnel(U0,z,wavelength,pp):
 
         U_Fres=np.fft.fftshift(np.fft.ifft2(FFT_U0*FFT_hz))
 
-        print('The Fresnel kernel has been computed in the space domain')
+        # print('The Fresnel kernel has been computed in the space domain')
 
     else: #Algorithm (c)
         FFT_hz=FresnelFunctionFT(H,W,z,wavelength,pp)
 
         U_Fres=np.fft.ifft2(FFT_U0*FFT_hz)
 
-        print('The Fresnel kernel has been computed in the frequency domain')
+        # print('The Fresnel kernel has been computed in the frequency domain')
         
     return U_Fres
